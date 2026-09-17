@@ -1,5 +1,3 @@
-# 📖 Clera Documentation
-
 Clera is a JavaScript runtime for building HTML-first apps on web, iOS, and Android.
 
 ---
