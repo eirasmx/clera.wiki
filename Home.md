@@ -30,4 +30,3 @@ Clera is a JavaScript runtime for building HTML-first apps on web, iOS, and Andr
 | [09: Examples](./09-examples/) | Complete working apps you can copy and learn from |
 | [10: AI](./10-ai/) | Prompts and rules for AI-assisted Clera development |
 | [11: Reference](./11-reference/) | HTML attributes, context API, lifecycle, config keys, error codes, version history |
-```{toctree}
